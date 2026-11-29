@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env*
+!.env.example
+client_secret*.json
+client_secret_*.json
+wp-config.php
+wp-config*.php
+*.pem
+*.key

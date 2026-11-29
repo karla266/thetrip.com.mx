@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es-MX" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
@@ -33,7 +33,12 @@
       "@type": "Organization",
       "name": "Basecamp 420",
       "url": "https://www.basecamp420.com/"
-    }
+    },
+    "sameAs": [
+      "https://www.youtube.com/@Basecamp420Trepacerros",
+      "https://www.instagram.com/basecamp_420/",
+      "https://www.facebook.com/Basecamp420Orizaba"
+    ]
   }
   </script>
 
@@ -59,7 +64,7 @@
         <button onclick="confirmarEdad()" class="flex-1 h-11 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition cursor-pointer">
           Soy mayor de 18 años
         </button>
-        <a href="https://www.basecamp420.com/adventure" class="flex-1 h-11 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-sm flex items-center justify-center transition">
+        <a href="https://www.basecamp420.com/vuelos" class="flex-1 h-11 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-sm flex items-center justify-center transition">
           Salir a Aventura
         </a>
       </div>
@@ -81,9 +86,9 @@
 
       <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
         <a href="#catalogo" class="hover:text-emerald-400 transition">Catálogo</a>
-        <a href="#mayoreo" class="hover:text-emerald-400 transition">Mayoreo & Vitrinas</a>
+        <a href="#mayoreo" class="hover:text-emerald-400 transition">Mayoreo &amp; Vitrinas</a>
         <a href="#ubicacion" class="hover:text-emerald-400 transition">Sucursal Orizaba</a>
-        <a href="https://www.basecamp420.com" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition">Hub Basecamp 420 ↗</a>
+        <a href="https://www.basecamp420.com" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition">Hub Basecamp 420 ↗</a>
       </nav>
 
       <div class="flex items-center gap-3">
@@ -140,8 +145,8 @@
             </li>
           </ul>
           <div class="pt-2">
-            <a href="https://wa.me/522727258748?text=Hola%20The%20Trip%20Orizaba,%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener" class="w-full h-11 rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-400 font-semibold text-sm flex items-center justify-center gap-2 transition">
-              Atención Oficial WhatsApp: 272 725 8748
+            <a href="https://www.basecamp420.com/checkout?utm_source=thetrip_mx&amp;utm_medium=hero_checkout" class="w-full h-11 rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-400 font-semibold text-sm flex items-center justify-center gap-2 transition">
+              Comprar en Checkout Oficial Basecamp 420 →
             </a>
           </div>
         </div>
@@ -154,7 +159,7 @@
     <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
       <div>
         <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Catálogo en Tiempo Real</h2>
-        <p class="text-sm text-slate-400 mt-1">Precios netos en MXN con IVA incluido. Selecciona productos para enviar al checkout.</p>
+        <p class="text-sm text-slate-400 mt-1">Precios netos en MXN con IVA incluido. Selecciona productos para enviar al checkout oficial.</p>
       </div>
 
       <div class="flex flex-col sm:flex-row gap-3">
@@ -164,8 +169,8 @@
 
     <div class="flex flex-wrap gap-2 mb-8" id="filtrosCategoria">
       <button data-cat="TODOS" class="filter-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-500 text-slate-950 cursor-pointer">Todos</button>
-      <button data-cat="CRISTALERIA" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#111827] text-slate-300 border border-slate-800 hover:border-slate-700 cursor-pointer">Cristalería Pyrex & Bongs</button>
-      <button data-cat="CONOS" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#111827] text-slate-300 border border-slate-800 hover:border-slate-700 cursor-pointer">Conos & Papel</button>
+      <button data-cat="CRISTALERIA" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#111827] text-slate-300 border border-slate-800 hover:border-slate-700 cursor-pointer">Cristalería Pyrex &amp; Bongs</button>
+      <button data-cat="CONOS" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#111827] text-slate-300 border border-slate-800 hover:border-slate-700 cursor-pointer">Conos &amp; Papel</button>
       <button data-cat="VAPORIZADORES" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#111827] text-slate-300 border border-slate-800 hover:border-slate-700 cursor-pointer">Vaporizadores</button>
       <button data-cat="ACCESORIOS" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#111827] text-slate-300 border border-slate-800 hover:border-slate-700 cursor-pointer">Accesorios (Stock / Preventa)</button>
     </div>
@@ -184,11 +189,11 @@
         </p>
       </div>
       <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
-        <a href="https://www.basecamp420.com/aliados?utm_source=thetrip_mx&utm_medium=b2b" class="h-12 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm flex items-center justify-center transition">
+        <a href="https://www.basecamp420.com/aliados?utm_source=thetrip_mx&amp;utm_medium=b2b" class="h-12 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm flex items-center justify-center transition">
           Solicitar Convenio Mayorista B2B
         </a>
-        <a href="https://wa.me/522727258748?text=Hola,%20me%20interesa%20cotizar%20una%20vitrina%20mayorista%20de%20The%20Trip" target="_blank" rel="noopener" class="h-12 px-6 rounded-xl bg-[#111827] hover:bg-slate-800 border border-slate-700 text-white font-semibold text-sm flex items-center justify-center transition">
-          Cotizar Vitrina por WhatsApp
+        <a href="https://www.basecamp420.com/checkout?utm_source=thetrip_mx&amp;utm_medium=b2b_pedido" class="h-12 px-6 rounded-xl bg-[#111827] hover:bg-slate-800 border border-slate-700 text-white font-semibold text-sm flex items-center justify-center transition">
+          Realizar Pedido en Checkout Basecamp 420 →
         </a>
       </div>
     </div>
@@ -196,15 +201,21 @@
 
   <!-- FOOTER -->
   <footer id="ubicacion" class="border-t border-slate-800/80 bg-[#090d16] py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 text-sm text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 text-sm text-slate-400">
       <div>
         <p class="font-bold text-white">The Trip Smoke Shop • Ecosistema Basecamp 420</p>
         <p class="mt-1">Oriente 27 y Norte 10, Orizaba, Veracruz, México • Tel: +52 272 725 8748</p>
       </div>
-      <div class="flex flex-wrap gap-5">
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="https://www.basecamp420.com/checkout" class="hover:text-emerald-400 transition">Checkout</a>
+        <a href="https://www.basecamp420.com/aliados?utm_source=thetrip_mx&amp;utm_medium=b2b" class="hover:text-emerald-400 transition">Aliados B2B</a>
         <a href="https://www.basecamp420.com/terminos" class="hover:text-white transition">Términos</a>
         <a href="https://www.basecamp420.com/legal" class="hover:text-white transition">Aviso Legal (+18)</a>
-        <a href="https://www.basecamp420.com/thetrip" class="hover:text-emerald-400 transition">Catálogo Completo en Basecamp 420</a>
+        <a href="https://www.basecamp420.com/thetrip" class="hover:text-emerald-400 transition">Catálogo Completo</a>
+        <span class="text-slate-700">|</span>
+        <a href="https://www.youtube.com/@Basecamp420Trepacerros" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">YouTube @Basecamp420Trepacerros</a>
+        <a href="https://www.instagram.com/basecamp_420/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">Instagram @basecamp_420</a>
+        <a href="https://www.facebook.com/Basecamp420Orizaba" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">Facebook</a>
       </div>
     </div>
   </footer>
@@ -234,21 +245,160 @@
   </div>
 
   <script>
-    const API_BASECAMP_URL = "https://www.basecamp420.com/api/catalogo?tenant=thetrip";
+    const BASECAMP_ORIGIN = "https://www.basecamp420.com";
+    const API_BASECAMP_URL = `${BASECAMP_ORIGIN}/api/catalogo?tenant=thetrip`;
+
+    const TERMINOS_BLOQUEADOS = [
+      "adaptador otg",
+      "adaptador usb",
+      "antena p/radio",
+      "aro de luz",
+      "cable 10m red",
+      "bocina recargable",
+      "tiara",
+      "papeleria madera"
+    ];
+
+    const RUTAS_BLOQUEADAS = [
+      "watermarked_img_",
+      "te-otros-"
+    ];
+
+    const ETIQUETAS_CATEGORIA = {
+      CRISTALERIA: "Cristalería Pyrex & Bongs",
+      CONOS: "Conos & Papel",
+      VAPORIZADORES: "Vaporizadores",
+      ACCESORIOS: "Accesorios Smoke Shop"
+    };
 
     const PRODUCTOS_RESPALDO = [
-      { sku: "TT-PYX-001", nombre: "Bong Beaker Pyrex Borosilicato 30cm", categoria: "CRISTALERIA", etiqueta: "Lista Oficial SICAR", badgeColor: "emerald", precio: 680.00, stock: 8, desc: "Vidrio borosilicato de 5mm de grosor con atrapahielos y difusor desmontable." },
-      { sku: "TT-CON-014", nombre: "Caja Conos King Size Raw Classic (50 pzas)", categoria: "CONOS", etiqueta: "Lista Oficial SICAR", badgeColor: "emerald", precio: 420.00, stock: 15, desc: "Display cerrado con 50 conos pre-rolados sin blanquear de combustión lenta." },
-      { sku: "TT-VAP-008", nombre: "Vaporizador Portátil Herba Convección Pro", categoria: "VAPORIZADORES", etiqueta: "Garantía Directa", badgeColor: "emerald", precio: 1850.00, stock: 4, desc: "Cámara cerámica de calentamiento rápido, control grado a grado y carga USB-C." },
-      { sku: "TT-ACC-102", nombre: "Grinder Metálico CNC 4 Piezas 63mm", categoria: "ACCESORIOS", etiqueta: "STOCK FÍSICO • Entrega Hoy", badgeColor: "emerald", precio: 360.00, stock: 12, desc: "Aluminio anodizado grado aeronáutico con malla polinizadora y espátula." },
-      { sku: "TT-ACC-205", nombre: "Charola Edición Especial + Kit Enrolado", categoria: "ACCESORIOS", etiqueta: "⏳ PREVENTA • Precio 2x", badgeColor: "amber", precio: 290.00, stock: 0, desc: "Drop quincenal bajo pedido. Reserva a precio preferencial 2x antes de llegada." },
-      { sku: "TT-PYX-019", nombre: "Pipa Spoon Pyrex Grueso Diseño Nebulosa", categoria: "CRISTALERIA", etiqueta: "Lista Oficial SICAR", badgeColor: "emerald", precio: 220.00, stock: 19, desc: "Cristalería artesanal de alta resistencia térmica, fácil limpieza." }
+      { sku: "TT-PYX-001", nombre: "Bong Beaker Pyrex Borosilicato 30cm", categoria: "CRISTALERIA", etiqueta: "Lista Oficial SICAR", badgeColor: "emerald", precio: 680.00, stock: 8, imagen: "", desc: "Vidrio borosilicato de 5mm de grosor con atrapahielos y difusor desmontable." },
+      { sku: "TT-CON-014", nombre: "Caja Conos King Size Raw Classic (50 pzas)", categoria: "CONOS", etiqueta: "Lista Oficial SICAR", badgeColor: "emerald", precio: 420.00, stock: 15, imagen: "", desc: "Display cerrado con 50 conos pre-rolados sin blanquear de combustión lenta." },
+      { sku: "TT-VAP-008", nombre: "Vaporizador Portátil Herba Convección Pro", categoria: "VAPORIZADORES", etiqueta: "Garantía Directa", badgeColor: "emerald", precio: 1850.00, stock: 4, imagen: "", desc: "Cámara cerámica de calentamiento rápido, control grado a grado y carga USB-C." },
+      { sku: "TT-ACC-102", nombre: "Grinder Metálico CNC 4 Piezas 63mm", categoria: "ACCESORIOS", etiqueta: "STOCK FÍSICO • Entrega Hoy", badgeColor: "emerald", precio: 360.00, stock: 12, imagen: "", desc: "Aluminio anodizado grado aeronáutico con malla polinizadora y espátula." },
+      { sku: "TT-ACC-205", nombre: "Charola Edición Especial + Kit Enrolado", categoria: "ACCESORIOS", etiqueta: "⏳ PREVENTA • Precio 2x", badgeColor: "amber", precio: 290.00, stock: 0, imagen: "", desc: "Drop quincenal bajo pedido. Reserva a precio preferencial 2x antes de llegada." },
+      { sku: "TT-PYX-019", nombre: "Pipa Spoon Pyrex Grueso Diseño Nebulosa", categoria: "CRISTALERIA", etiqueta: "Lista Oficial SICAR", badgeColor: "emerald", precio: 220.00, stock: 19, imagen: "", desc: "Cristalería artesanal de alta resistencia térmica, fácil limpieza." }
     ];
 
     let catalogoActivo = [...PRODUCTOS_RESPALDO];
     let categoriaActual = "TODOS";
     let terminoBusqueda = "";
     let carrito = [];
+
+    function normalizarTextoFiltro(valor) {
+      return String(valor || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase();
+    }
+
+    function escapeHtml(valor) {
+      return String(valor || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function crearFallbackMarca(categoria) {
+      const sub = ETIQUETAS_CATEGORIA[categoria] || "The Trip Smoke Shop";
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#0f172a"/>
+            <stop offset="100%" stop-color="#06281e"/>
+          </linearGradient>
+        </defs>
+        <rect width="640" height="420" fill="url(#bg)"/>
+        <circle cx="320" cy="175" r="54" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
+        <text x="320" y="187" text-anchor="middle" fill="#34d399" font-family="system-ui,sans-serif" font-size="34" font-weight="900">TT</text>
+        <text x="320" y="264" text-anchor="middle" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">THE TRIP SMOKE SHOP</text>
+        <text x="320" y="294" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="600">${sub} • Orizaba</text>
+      </svg>`;
+      return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+    }
+
+    function resolverUrlImagen(url) {
+      if (!url || typeof url !== "string") return "";
+      const limpia = url.trim();
+      if (!limpia) return "";
+      if (/^https?:\/\//i.test(limpia)) return limpia;
+      if (limpia.startsWith("//")) return `https:${limpia}`;
+      return `${BASECAMP_ORIGIN}${limpia.startsWith("/") ? "" : "/"}${limpia}`;
+    }
+
+    function extraerImagenesRaw(raw) {
+      const candidatas = [];
+      const agregar = (val) => {
+        if (typeof val === "string" && val.trim()) candidatas.push(val.trim());
+        else if (val && typeof val === "object") {
+          if (typeof val.url === "string" && val.url.trim()) candidatas.push(val.url.trim());
+          else if (typeof val.src === "string" && val.src.trim()) candidatas.push(val.src.trim());
+        }
+      };
+
+      agregar(raw.imagen);
+      agregar(raw.imagen_url);
+      agregar(raw.image);
+      agregar(raw.imageUrl);
+      agregar(raw.foto);
+      agregar(raw.thumbnail);
+
+      if (Array.isArray(raw.imagenes)) {
+        raw.imagenes.forEach(agregar);
+      } else if (typeof raw.imagenes === "string" && raw.imagenes.trim()) {
+        const s = raw.imagenes.trim();
+        if (s.startsWith("[")) {
+          try {
+            const arr = JSON.parse(s);
+            if (Array.isArray(arr)) arr.forEach(agregar);
+          } catch (_) {}
+        } else {
+          agregar(s);
+        }
+      }
+
+      if (Array.isArray(raw.images)) {
+        raw.images.forEach(agregar);
+      }
+
+      return candidatas;
+    }
+
+    function debeOcultarArticulo(raw, imagenesCandidatas) {
+      const textoCombinado = normalizarTextoFiltro([
+        raw.nombre,
+        raw.name,
+        raw.categoria,
+        raw.category,
+        raw.subcategoria,
+        raw.marca,
+        raw.brand,
+        raw.sku,
+        raw.clave,
+        raw.slug,
+        raw.descripcion,
+        raw.description
+      ].join(" "));
+
+      if (TERMINOS_BLOQUEADOS.some(term => textoCombinado.includes(term))) {
+        return true;
+      }
+
+      const rutasCombinadas = normalizarTextoFiltro([
+        raw.sku,
+        raw.clave,
+        raw.slug,
+        ...imagenesCandidatas
+      ].join(" "));
+
+      if (RUTAS_BLOQUEADAS.some(pat => rutasCombinadas.includes(pat))) {
+        return true;
+      }
+
+      return false;
+    }
 
     function confirmarEdad() {
       localStorage.setItem("thetrip_age_verified_18", "true");
@@ -260,14 +410,17 @@
     }
 
     function normalizarItemAPI(raw) {
-      const nombre = String(raw.nombre || raw.name || "");
-      const catRaw = String(raw.categoria || raw.category || "ACCESORIOS").toUpperCase();
-      // Exclusión estricta de marca externa Tiara
-      if (nombre.toLowerCase().includes("tiara") || catRaw.includes("TIARA")) return null;
+      if (!raw || typeof raw !== "object") return null;
+      const imagenesCandidatas = extraerImagenesRaw(raw);
+      if (debeOcultarArticulo(raw, imagenesCandidatas)) return null;
 
+      const nombre = String(raw.nombre || raw.name || "").trim();
+      if (!nombre) return null;
+
+      const catRaw = normalizarTextoFiltro(raw.categoria || raw.category || "ACCESORIOS").toUpperCase();
       let categoria = "ACCESORIOS";
-      if (catRaw.includes("CRISTAL") || catRaw.includes("BONG") || catRaw.includes("PYREX")) categoria = "CRISTALERIA";
-      else if (catRaw.includes("CONO") || catRaw.includes("PAPEL")) categoria = "CONOS";
+      if (catRaw.includes("CRISTAL") || catRaw.includes("BONG") || catRaw.includes("PYREX") || catRaw.includes("PIPA")) categoria = "CRISTALERIA";
+      else if (catRaw.includes("CONO") || catRaw.includes("PAPEL") || catRaw.includes("BLUNT")) categoria = "CONOS";
       else if (catRaw.includes("VAP")) categoria = "VAPORIZADORES";
 
       const esPreventa = Boolean(raw.preventa) || Number(raw.existencia ?? raw.stock ?? 1) <= 0;
@@ -275,14 +428,17 @@
         ? (esPreventa ? "⏳ PREVENTA • Precio 2x" : "STOCK FÍSICO • Entrega Hoy")
         : "Lista Oficial SICAR";
 
+      const primeraImagen = imagenesCandidatas.length > 0 ? resolverUrlImagen(imagenesCandidatas[0]) : "";
+
       return {
-        sku: String(raw.sku || raw.clave || "SKU-TT"),
+        sku: String(raw.sku || raw.clave || "SKU-TT").trim(),
         nombre,
         categoria,
         etiqueta,
         badgeColor: esPreventa && categoria === "ACCESORIOS" ? "amber" : "emerald",
-        precio: parseFloat(raw.precio1 || raw.precio || raw.price || 0),
+        precio: parseFloat(raw.precio1 || raw.precio || raw.price || 0) || 0,
         stock: Number(raw.existencia ?? raw.stock ?? 1),
+        imagen: primeraImagen,
         desc: String(raw.descripcion || raw.description || "Disponible para entrega inmediata en Orizaba o envío nacional.")
       };
     }
@@ -301,7 +457,7 @@
 
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
-        const listaRaw = Array.isArray(data) ? data : (data.productos || data.items || []);
+        const listaRaw = Array.isArray(data) ? data : (data.productos || data.items || data.data || []);
         const filtrados = listaRaw.map(normalizarItemAPI).filter(Boolean);
 
         if (filtrados.length > 0) {
@@ -319,12 +475,18 @@
       renderProductos();
     }
 
+    function manejarErrorImagen(imgEl, categoria) {
+      imgEl.onerror = null;
+      imgEl.src = crearFallbackMarca(categoria);
+      imgEl.dataset.fallback = "true";
+    }
+
     function renderProductos() {
       const grid = document.getElementById("gridProductos");
       const lista = catalogoActivo.filter(p => {
         const matchCat = categoriaActual === "TODOS" || p.categoria === categoriaActual;
-        const q = terminoBusqueda.trim().toLowerCase();
-        const matchText = !q || p.nombre.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q);
+        const q = normalizarTextoFiltro(terminoBusqueda.trim());
+        const matchText = !q || normalizarTextoFiltro(p.nombre).includes(q) || normalizarTextoFiltro(p.sku).includes(q);
         return matchCat && matchText;
       });
 
@@ -337,29 +499,51 @@
         const badgeCls = p.badgeColor === "amber"
           ? "bg-amber-500/10 border-amber-500/30 text-amber-400"
           : "bg-emerald-500/10 border-emerald-500/30 text-emerald-400";
+        const imgSrc = p.imagen ? p.imagen : crearFallbackMarca(p.categoria);
+        const esFallback = p.imagen ? "false" : "true";
         return `
-          <article class="bg-[#111827] border border-slate-800/90 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition">
+          <article class="bg-[#111827] border border-slate-800/90 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-slate-700 transition group">
             <div>
-              <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="text-[11px] font-mono text-slate-500">${p.sku}</span>
-                <span class="px-2.5 py-0.5 rounded-lg border text-[11px] font-bold ${badgeCls}">${p.etiqueta}</span>
+              <div class="aspect-[4/3] w-full bg-[#0b1120] overflow-hidden border-b border-slate-800/80 relative">
+                <img
+                  src="${escapeHtml(imgSrc)}"
+                  alt="${escapeHtml(p.nombre)} — The Trip Smoke Shop Orizaba"
+                  loading="lazy"
+                  decoding="async"
+                  data-fallback="${esFallback}"
+                  onerror="manejarErrorImagen(this, '${escapeHtml(p.categoria)}')"
+                  class="w-full h-full object-cover object-center transition duration-500 group-hover:scale-105"
+                />
               </div>
-              <h3 class="text-lg font-bold text-white leading-snug">${p.nombre}</h3>
-              <p class="text-sm text-slate-400 mt-2 leading-relaxed">${p.desc}</p>
+              <div class="p-6 pb-2">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-mono text-slate-500">${escapeHtml(p.sku)}</span>
+                  <span class="px-2.5 py-0.5 rounded-lg border text-[11px] font-bold ${badgeCls}">${escapeHtml(p.etiqueta)}</span>
+                </div>
+                <h3 class="text-lg font-bold text-white leading-snug">${escapeHtml(p.nombre)}</h3>
+                <p class="text-sm text-slate-400 mt-2 leading-relaxed line-clamp-3">${escapeHtml(p.desc)}</p>
+              </div>
             </div>
-            <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-              <div>
-                <span class="text-[11px] text-slate-500 block">Precio Neto</span>
-                <span class="text-xl font-black text-white tabular-nums">$${p.precio.toFixed(2)}</span>
+            <div class="px-6 pb-6">
+              <div class="mt-4 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                <div>
+                  <span class="text-[11px] text-slate-500 block">Precio Neto</span>
+                  <span class="text-xl font-black text-white tabular-nums">$${p.precio.toFixed(2)}</span>
+                </div>
+                <button data-add-sku="${escapeHtml(p.sku)}" class="h-10 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition cursor-pointer">
+                  + Agregar
+                </button>
               </div>
-              <button onclick="agregarCarrito('${p.sku}')" class="h-10 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition cursor-pointer">
-                + Agregar
-              </button>
             </div>
           </article>
         `;
       }).join("");
     }
+
+    document.getElementById("gridProductos").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-add-sku]");
+      if (btn) agregarCarrito(btn.dataset.addSku);
+    });
 
     document.querySelectorAll(".filter-btn").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -400,7 +584,7 @@
       container.innerHTML = carrito.map((item, idx) => `
         <div class="bg-[#0b1120] border border-slate-800 rounded-xl p-3 flex items-center justify-between gap-3">
           <div>
-            <p class="text-sm font-semibold text-white">${item.nombre}</p>
+            <p class="text-sm font-semibold text-white">${escapeHtml(item.nombre)}</p>
             <p class="text-xs text-slate-400 tabular-nums">${item.qty} x $${item.precio.toFixed(2)} MXN</p>
           </div>
           <button onclick="eliminarItem(${idx})" class="text-xs text-rose-400 hover:text-rose-300 font-bold cursor-pointer">Quitar</button>
@@ -420,7 +604,7 @@
     function irACheckoutBasecamp() {
       if (carrito.length === 0) return;
       const itemsParam = encodeURIComponent(carrito.map(i => `${i.sku}:${i.qty}`).join(","));
-      window.location.href = `https://www.basecamp420.com/checkout?utm_source=thetrip_mx&utm_medium=storefront&items=${itemsParam}`;
+      window.location.href = `${BASECAMP_ORIGIN}/checkout?utm_source=thetrip_mx&utm_medium=storefront&items=${itemsParam}`;
     }
 
     cargarCatalogoEnVivo();
